@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7f0;
+    margin: 0;
+    color: #5a4636;
+}
+
+/* Header */
+header {
+    background-color: #ffdbc9;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #5a4636;
+}
+
+nav a:hover {
+    color: #c15a42;
+}
+
+/* Cakes */
+.cakes-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.cake-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.cake {
+    background: #ffe8dd;
+    padding: 15px;
+    width: 220px;
+    border-radius: 12px;
+}
+
+.cake img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Contact Form */
+.contact-section {
+    background: #ffe8dd;
+    padding: 40px;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #c9a59a;
+}
+
+button {
+    padding: 12px;
+    background: #ffb59b;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: #ff9f7f;
+}
+
+#formMessage {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #ffdbc9;
+    text-align: center;
+    padding: 20px;
+}
